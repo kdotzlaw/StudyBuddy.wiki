@@ -1,6 +1,6 @@
 # Meeting Notes - 19/01/2023
 12pm-12:15pm
-## Agenda
+### Agenda
 - choose team leader, assign roles, set brainstorming meeting, discuss potential technologies   
 ### Group Roles
 Team Leader: **Andrea**   
@@ -11,6 +11,45 @@ Documentation: **Katrina** and **Millan**
 Frontend: work with Docker/Jenkins configs, Vue, NodeJS, write frontend tests   
 Backend: work with databases, servers, logistics, write backend tests   
 Documentation: prepare milestone documents (via Google Docs), document tests, take meeting minutes
-## Meeting Summary
+### Meeting Summary
 - assigned group roles, discussed frontend/backend technologies
 - next meeting: _**21-01-2023**_
+
+# Meeting Notes - 21/01/2023
+5:15pm - 6:45pm
+### Agenda
+- discuss important dates, brainstorm ideas, choose project idea, identify core features, set tasks for sprint 1, choose a time for weekly meetings   
+### Important Dates
+- Join a team & set TA meeting: **Jan 22**
+- Meet with TA: **Jan 29, 1-2:30pm**
+- Project Proposal Due: **Jan 29**
+- Proposal Presentation: **Feb 2**   
+### Brainstorming
+Team Name: **The Procrastinators**   
+Idea: **Study Buddy**
+Possible features:
+- level up feature
+- academic progress tracking (graphic to show progress)
+- track important dates, studying, grades (current grades with weights and marks)
+- set grade goals & study goals (could enter a desired grade & grade breakdown or time to study - reward/level up when goal is hit)
+- schedule/time table display
+- study companion could say motivational quotes or comment about user progress
+- metadata about course ie office hours, prof office location   
+### Feature Breakdown
+1. Tracking academic & study progress
+2. Important dates tracker
+3. Grade tracker/calculator
+4. Level up companion
+5. Non-functional feature (capacity)   
+### Sprint 1 Task Breakdown
+- **Andrea**: set team meetings, architecture block diagram, frontend and github actions setup, colour scheme
+- **Millan**: project proposal design, primary writer, proposal presentation
+- **Katrina**: meeting minutes, editor, assign issues, proposal readme, set TA meeting
+- **Ryan**: user stories, backend setup, incentive development   
+### Meeting Summary
+- brainstormed and decided on an idea: Study Buddy
+- started writing user stories and identified core features in project proposal document
+- selected potential technologies and agreed on frontend/backend role division
+- assigned tasks for sprint 1
+- chose a regular meeting time: **Meetings every Saturday**
+
