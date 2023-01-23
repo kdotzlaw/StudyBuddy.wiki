@@ -1,5 +1,6 @@
 # Meeting Notes - 19/01/2023
-12pm-12:15pm
+Time: 12pm-12:15pm   
+Attendance: everyone attended   
 ### Agenda
 - choose team leader, assign roles, set brainstorming meeting, discuss potential technologies   
 ### Group Roles
@@ -16,7 +17,8 @@ Documentation: prepare milestone documents (via Google Docs), document tests, ta
 - next meeting: _**21-01-2023**_
 
 # Meeting Notes - 21/01/2023
-5:15pm - 6:45pm
+Time: 5:15pm - 6:45pm   
+Attendance: everyone attended   
 ### Agenda
 - discuss important dates, brainstorm ideas, choose project idea, identify core features, set tasks for sprint 1, choose a time for weekly meetings   
 ### Important Dates
