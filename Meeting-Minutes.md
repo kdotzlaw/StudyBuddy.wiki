@@ -1,4 +1,4 @@
-# Meeting Notes - 19/01/2023
+# 19/01/2023
 Time: 12pm-12:15pm   
 Attendance: everyone attended   
 ### Agenda
@@ -16,7 +16,7 @@ Documentation: prepare milestone documents (via Google Docs), document tests, ta
 - assigned group roles, discussed frontend/backend technologies
 - next meeting: _**21-01-2023**_
 
-# Meeting Notes - 21/01/2023
+# 21/01/2023
 Time: 5:15pm - 6:45pm   
 Attendance: everyone attended   
 ### Agenda
