@@ -55,3 +55,20 @@ Possible features:
 - assigned tasks for sprint 1
 - chose a regular meeting time: **Meetings every Saturday**
 
+# 26/01/2023
+Time: 8:30pm -   
+Attendance:   
+**REMINDER: TA meeting Friday, 27th at 1:30pm via Webex**
+### Agenda
+- go over project proposal document as a team
+- discuss proposed issues and user stories
+- discuss sprint 2 issues
+
+### Meeting Summary
+
+# 27/01/2023
+Time: 1:30pm -    
+Attendance:
+### Agenda
+- discuss project proposal with TA
+### Meeting Summary
