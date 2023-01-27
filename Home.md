@@ -7,3 +7,4 @@ Welcome to the StudyBuddy wiki! Use the sidebar to navigate our project document
 | Millan David | millandavid | Documentation/Frontend |
 | Katrina Dotzlaw | kdotzlaw | Documentation/Backend |
 |Ryan Dotzlaw | rdotzlaw | Backend |
+| Elieser Capillar| capillae | Frontend|
