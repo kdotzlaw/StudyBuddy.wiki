@@ -72,6 +72,7 @@ Attendance:  Millan, Katrina, Ryan, Andrea(9:15pm-9:53pm)
 - talked about everyone's technical skills and added a skills section to proposal document
 - merged the documentation branch to main
 - decided that we need a cool slogan
+- discussed adding a 5th person to the team
 ### Tasks
 - **Andrea**: block diagram, beautify readme on git
 - **Millan**: prepare presentation
