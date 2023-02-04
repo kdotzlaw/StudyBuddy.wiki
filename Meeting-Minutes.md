@@ -1,8 +1,7 @@
 # 19/01/2023
 Time: 12pm-12:15pm   
 Attendance: everyone attended   
-### Agenda
-- choose team leader, assign roles, set brainstorming meeting, discuss potential technologies   
+Agenda: choose team leader, assign roles, set brainstorming meeting, discuss potential technologies   
 ### Group Roles
 Team Leader: **Andrea**   
 Frontend: **Andrea** and **Millan**   
@@ -19,9 +18,8 @@ Documentation: prepare milestone documents (via Google Docs), document tests, ta
 # 21/01/2023
 Time: 5:15pm - 6:45pm   
 Attendance: everyone attended   
-### Agenda
-- discuss important dates, brainstorm ideas, choose project idea, identify core features, set tasks for sprint 1, choose a time for weekly meetings   
-### Important Dates
+Agenda: discuss important dates, brainstorm ideas, choose project idea, identify core features, set tasks for sprint 1, choose a time for weekly meetings   
+Important Dates:
 - Join a team & set TA meeting: **Jan 22**
 - Meet with TA: **Jan 29, 1-2:30pm**
 - Project Proposal Due: **Jan 29**
@@ -59,10 +57,7 @@ Possible features:
 Time: 8:30pm - 9:53pm   
 Attendance:  Millan, Katrina, Ryan, Andrea(9:15pm-9:53pm)    
 **REMINDER: TA meeting Friday, 27th at 1:30pm via Webex**
-### Agenda
-- go over project proposal document as a team
-- discuss proposed issues and user stories
-- discuss sprint 2 issues
+Agenda: go over project proposal document as a team, discuss proposed issues and user stories, discuss sprint 2 issues
 ### Notes
 - Andrea will create the architecture block diagram
 - User stories have been re-written to specification provided in rubric
@@ -88,9 +83,7 @@ Attendance:  Millan, Katrina, Ryan, Andrea(9:15pm-9:53pm)
 # 27/01/2023
 Time: 1:37pm - 2pm
 Attendance: Katrina, Ryan, Andrea, Millan, Eli
-### Agenda
-- discuss project proposal with TA
-- discuss architecture diagram and potential technologies
+Agenda: discuss project proposal with TA, discuss architecture diagram and potential technologies
 ### Discussion
 - Andrea went over the project proposal and showed the design mockups
 - Andrea presented the architecture diagram
@@ -132,10 +125,46 @@ Agenda: discuss task distribution, discuss features to implement in sprint 2, re
 - CI/CD references: look at previous projects
 - Ideally, implementation is done by **Feb 12**
 - Millan will call meetings if Andrea doesn't
--  graphics will be implemented as we go (no set deadline)
+- graphics will be implemented as we go (no set deadline)
 - unlockable background details: landscape, based on mockups, needs dimensions for actual implementation
 ### Meeting Summary
 - All team members have tasks assigned and will keep rest of team updated in `dev-log` channel
 - Team members will aim to have implementation done by **Feb 12** so we have time for testing and documentation
 - Features to implement: **Login/Registration**, **Homepage**, **Study tracking**, **Calendar/Timetable**
-## **Next meeting Saturday, Feb 4th at 1pm**
+- Next meeting: **Saturday, Feb 4th at 1pm**
+
+# 04/02/2023
+Time: 1:13pm - 1:40pm
+Attendance: Katrina, Ryan, Andrea, Millan
+Agenda: progress updates (frontend/backend), any issues team is having, frontend/backend interactions
+### Tasks
+- **Andrea** and **Millan** pair programming either **Sunday 2-4pm / 9pm-** or **Monday morning** 
+- **Katrina** and **Andrea** working on the storyboard and sequence diagrams (based on storyboard)
+- **Millan** and **Ryan** work on frontend/backend of login/registration
+- **Ryan** create OpenAPI document
+- **Eli** works on yaml and setting up CI/CD
+- **Katrina** and **Ryan** integrate db with flask server, possibly using the docker container
+
+### Progress Updates
+- Sequence diagrams, user storyboard, db design docs have been started/pushed to docs branch
+- Flask server is running and pushed to backend branch
+- stub api requests created in `server.py`
+- db architecture completed and db pushed to backend branch
+- introduction to Vue components, starting development
+- 
+### Discussion
+- Next week, start writing tests and docs
+- Login/create account page is the same, login is a popup modal
+- Logic like grade calcs done on server side (katrina and ryan will handle this)
+- Node.js handles simple validation (ex. is username valid?), backend does authentication
+- close all git issues with comments
+- study time could have start/end timestamps, backend would calculate the total number of hours
+- potential frontend: time studied timer stays visible in browser tab when minimized
+
+### Meeting Summary
+- Backend: flask server and db pushed to backend branch
+- Frontend: storyboarding for Vue components, beginning dev
+- Pair Programming for Frontend Vue components to establish code standards/component design
+- Testing and test plans start next week
+- assigned tasks and discussed frontend/backend communication
+- Next meeting: **Saturday Feb 11th at 1pm**
