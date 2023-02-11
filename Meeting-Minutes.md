@@ -84,7 +84,7 @@ Agenda: go over project proposal document as a team, discuss proposed issues and
 Time: 1:37pm - 2pm
 Attendance: Katrina, Ryan, Andrea, Millan, Eli
 Agenda: discuss project proposal with TA, discuss architecture diagram and potential technologies
-### Discussion
+### Notes
 - Andrea went over the project proposal and showed the design mockups
 - Andrea presented the architecture diagram
 - Decided on using GitHub Actions for the CI/CD pipeline because its simpler
@@ -119,7 +119,7 @@ Agenda: discuss task distribution, discuss features to implement in sprint 2, re
 |Eli| Test plans (team will help)| unlockable background design| CI/CD setup, regression testing, frontend test cases, frontend testing|
 
 *assignment can change based on who has the most free time
-### Discussion
+### Notes
 - Open and close bugs individually
 - code reviewers can approve and merge code
 - CI/CD references: look at previous projects
@@ -152,7 +152,7 @@ Agenda: progress updates (frontend/backend), any issues team is having, frontend
 - db architecture completed and db pushed to backend branch
 - introduction to Vue components, starting development
 - 
-### Discussion
+### Notes
 - Next week, start writing tests and docs
 - Login/create account page is the same, login is a popup modal
 - Logic like grade calcs done on server side (katrina and ryan will handle this)
@@ -168,3 +168,39 @@ Agenda: progress updates (frontend/backend), any issues team is having, frontend
 - Testing and test plans start next week
 - assigned tasks and discussed frontend/backend communication
 - Next meeting: **Saturday Feb 11th at 1pm**
+
+# 11/02/2023
+Time: 1pm-1:53pm   
+Attendance: Everyone   
+Agenda: progress update on frontend/backend/CICD, discuss frontend/backend integration, discuss test plans, discuss release plan, Docker containers     
+
+### Progress Updates
+- Closed issues: #67, #66, #62, #48, #47, #37
+- Account login/registration UI completed, github actions setup, CI/CD frontend docker container done, unit test workflows are done, OpenAPI doc completed, API server with API setup with account management functions, DB created and pushed, DB stub data created and pushed, DB get/set python functions created and pushed.
+- sequence diagrams (account management, study tracking, calendar) created
+- interactive user storyboard created
+
+### Notes
+- ready to merge all branches into main 
+- begin writing tests asap
+- test plan doc will be pushed to git so everyone can edit
+- email prof re changing core feature from incentive development to account management
+- discovered an issue with CI when performing merge to main
+- added repo secret for docker access
+- decided that time_studied will be committed to db and needs python logic (not study session, just total time per class)
+- username/display name are going to be stored in db but not used during authentication
+
+### Tasks
+- **Andrea**: slot forms into modal (slots), make requirement cards, work on displays for classes and requirements
+- **Millan**: pina passing stuff, frontend with backend endpoints
+- **Eli**: backend docker image, server docker image, python docker image, create docker container(s), workflow for regression testing (for merging to main), fix current issue with CI
+- **Katrina**: backend tests, backend test plan, release plan, update meeting notes
+- **Ryan**: process jsons from frontend, backend tests, backend test plan documentation, release plan
+
+### Meeting Summary
+- assigned tasks to team members based on current sprint 2 progress
+- merged branches into main
+- identified CI/CD issues
+- closed issues #67 #66 #48 #62 #37 #47
+- discussed and agreed on project changes
+- Next Meeting: **Monday, Feb 13 at 7pm**
