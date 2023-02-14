@@ -206,7 +206,7 @@ Agenda: progress update on frontend/backend/CICD, discuss frontend/backend integ
 - Next Meeting: **Monday, Feb 13 at 7pm**
 
 # 13/02/2023
-Time: 7pm -   
+Time: 7pm -  8:34pm
 Attendance: Everyone   
 Agenda: integrate frontend and backend, test CI with unittests and regression tests   
 
@@ -229,6 +229,17 @@ Agenda: integrate frontend and backend, test CI with unittests and regression te
 - Andrea: finish class page, class routes, slot forms into modal (form manager)
 - Millan: class routes, validation tests for login/registration (could move outside of component)
 - Katrina: test plan doc, class db functions, db class tests
-- Ryan: API tests, test plan doc
+- Ryan: API class tests, test plan doc
 
 ### Meeting Summary
+- Merged branches and created a dedicated development branch
+- assigned tasks to team members based on progress updates presented in meeting
+- identified problems with CI/CD backend test suite (needs docker build)
+
+### Backend Meeting (meeting after the meeting)
+Time: 8:34pm - 9:15pm
+Attendance: Katrina, Ryan, Andrea, Eli
+#### Notes
+- attempted to address backend CI issues by launching docker container
+- worked on running sql server in docker container
+- did not resolve CI issue
