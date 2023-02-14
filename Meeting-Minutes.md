@@ -204,3 +204,31 @@ Agenda: progress update on frontend/backend/CICD, discuss frontend/backend integ
 - closed issues #67 #66 #48 #62 #37 #47
 - discussed and agreed on project changes
 - Next Meeting: **Monday, Feb 13 at 7pm**
+
+# 13/02/2023
+Time: 7pm -
+Attendance: Everyone
+Agenda: integrate frontend and backend, test CI with unittests and regression tests
+
+### Notes
+- Went over progress for frontent<->API->DB
+- backend API needs tp process json from body, not header: fixed during meeting
+- backend needs a gitignore: created and pushed during meeting
+- frontend and backend unit tests added
+- frontend devs decided that frontend routes are dynamic and dependent on PK of class
+- CI bugs (build, regression tests) fixed during meeting
+- Docker workflow for backend not complete yet, currently creates a python image. 
+- Docker backend dependencies needed: pushed during meeting
+- other workflows completed
+- Merging branches to main: fixed conflicts during meeting
+- Team decided that we will push a development branch to main for final build and will work off forks of dev branch during the dev process
+- eventually, db 'password' will need to be `varchar(512)` for hashing purposes
+
+### Tasks
+- Eli: docker container for backend, test plan doc
+- Andrea: finish class page, class routes, slot forms into modal (form manager)
+- Millan: class routes, validation tests for login/registration (could move outside of component)
+- Katrina: test plan doc, class db functions, db class tests
+- Ryan: API tests, test plan doc
+
+### Meeting Summary
