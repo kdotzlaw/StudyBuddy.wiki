@@ -206,9 +206,9 @@ Agenda: progress update on frontend/backend/CICD, discuss frontend/backend integ
 - Next Meeting: **Monday, Feb 13 at 7pm**
 
 # 13/02/2023
-Time: 7pm -
-Attendance: Everyone
-Agenda: integrate frontend and backend, test CI with unittests and regression tests
+Time: 7pm -   
+Attendance: Everyone   
+Agenda: integrate frontend and backend, test CI with unittests and regression tests   
 
 ### Notes
 - Went over progress for frontent<->API->DB
