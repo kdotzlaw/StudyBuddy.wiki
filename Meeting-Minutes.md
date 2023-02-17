@@ -270,6 +270,7 @@ Agenda: merge branches to dev, close sprint2 issues, progress updates, prep for 
 - Does the test plan need to be the exact word document or is the google doc we made fine?
 - Are we submitting the test plan to umlearn or hosting it on the wiki?
 - Where do we put the sequence diagrams? Wiki? Umlearn?
+- Does the GitHub Workflow (CI) need to make at least 1 dev review the merge before allowing it?
 ### TODO
 - Close issues for sprint 2
 - Backend Class methods
