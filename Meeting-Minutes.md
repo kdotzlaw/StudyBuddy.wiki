@@ -243,3 +243,42 @@ Attendance: Katrina, Ryan, Andrea, Eli
 - attempted to address backend CI issues by launching docker container
 - worked on running sql server in docker container
 - did not resolve CI issue
+
+# 16/02/2023
+Time: 7pm - 9:27pm   
+Attendance: Everyone   
+Agenda: merge branches to dev, close sprint2 issues, progress updates, prep for TA meeting, fill out test plan doc   
+### Notes
+- fixed API test bug that broke workflow
+- confirmed that workflow and docker deployment works
+- Merged `frontend->development`
+- Merged `backend->development`
+- Docker container authentication broke local dev authentication, work-around: manual system integration test done through a backend dev
+- performed manual integration testing with frontend/server/db to check server responses:  identified and tagged a `400 Bad Request` bug response received when attempting to logout user
+- decided that changelog will be an entry on the wiki page, completed version 1.0.0
+- test plan can also be hosted there
+- added team roles and info to Test Plan 
+- defined scope of sprint 2 in Test Plan 
+- Added frontend/backend/API test acceptance criteria and descriptions to Test Plan
+- identified test acceptance criteria for system
+- Closed issues: ** 56, 45, 50, 41, 40, 42, 49, 46, 43, 71, 39, 38, 15, 16, 84, 69, 77, 47, 37, 3, 70, 67, 66, 10, 48**
+### TA Meeting Prep
+#### Questions
+- What is meant by detailed description of roles? Is it referring to the roles in testing, or for the entire project?
+- RE bugs: is it alright to have bugs as long as we tag them as bugs and plan to address them in sprint 3?
+- Test Coverage: is there a specific type we are supposed to be using? Ex) %functions covered, %files covered, %lines covered?
+- Does the test plan need to be the exact word document or is the google doc we made fine?
+- Are we submitting the test plan to umlearn or hosting it on the wiki?
+- Where do we put the sequence diagrams? Wiki? Umlearn?
+### TODO
+- Close issues for sprint 2
+- Backend Class methods
+- fix 400 bad request API bug
+- **Clean up code!!! Add comments to describe methods, remove unnecessary comments. remove unnecessary prints...**
+### Meeting Summary
+- Merged branches to dev
+- Identified things left to do
+- Did manual integration test of system
+- Identified bugs and tagged them
+- Closed issues relating to sprint 2
+**REMINDER: TA Meeting Friday, February 17th at 1:30pm via Webex**
