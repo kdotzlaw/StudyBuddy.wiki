@@ -285,9 +285,9 @@ Agenda: merge branches to dev, close sprint2 issues, progress updates, prep for 
 **REMINDER: TA Meeting Friday, February 17th at 1:30pm via Webex**
 
 # 17/02/2023
-Time: 1:30pm - 2pm
-Attendance: Everyone
-Agenda: Sprint 2 Evaluation
+Time: 1:30pm - 2pm   
+Attendance: Everyone   
+Agenda: Sprint 2 Evaluation   
 
 ### Notes
 - Went through project progress with TA
@@ -295,6 +295,7 @@ Agenda: Sprint 2 Evaluation
 - 400 request errors are common and are okay
 - Bugs are okay as long as they're tagged and assigned to sprint 3
 - Test plan and sequence diagrams on main branch and on the wiki
+
 ### Meeting Summary
-- completed evaluation
+- completed evaluation   
 **Next Meeting: February 21 at 1pm**
