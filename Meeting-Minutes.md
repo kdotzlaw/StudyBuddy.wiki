@@ -280,5 +280,5 @@ Agenda: merge branches to dev, close sprint2 issues, progress updates, prep for 
 - Identified things left to do
 - Did manual integration test of system
 - Identified bugs and tagged them
-- Closed issues relating to sprint 2
+- Closed issues relating to sprint 2   
 **REMINDER: TA Meeting Friday, February 17th at 1:30pm via Webex**
