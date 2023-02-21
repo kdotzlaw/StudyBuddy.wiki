@@ -299,3 +299,29 @@ Agenda: Sprint 2 Evaluation
 ### Meeting Summary
 - completed evaluation   
 **Next Meeting: February 21 at 1pm**
+
+# 21/02/2023
+Time: 1:05pm - 1:30pm   
+Attendance: Everyone   
+Agenda: plan sprint 3, create and assign issues, go over sprint 3 grading   
+### Notes
+- **Sprint 3 due March 10**
+- Docker container updates: frontend container is done, backend container needs `db.py` and `server.py`
+- Features to implement: Calendar, grade calculator
+- if there's time, could implement buddy level system
+- need integration and acceptance tests for frontend/backend (frontend will handle most of them)
+- could already have integration tests between server-db, server-frontend
+- always branch from develop
+#### Sprint 3 Tasks
+| Team Member| Task|
+|-|-|
+| Andrea| develop Vue components for calendar and grade calculator, research integration/acceptance tests for frontend|
+| Millan|develop Vue components, develop grade calculator forms, frontend testing|
+|Eli|- finalize CD containers, update test plans, help with frontend/backend dev, create load testing workflow|
+|Katrina| db methods for calendar/tasks/grades, fix db method bugs (cases when null), db tests, meeting minutes, update github documentation to include sprint 3 |
+|Ryan| server bug issues (can look/edit frontend to pass cookies), finish feature endpoints, server tests, password encryption, beginner load testing (research and test server)|
+
+### Meeting Summary
+- assigned sprint 3 tasks
+- discussed implementation of remaining features and testing
+- Next Meeting (subject to change): **Thursday, March 2 at 7**
