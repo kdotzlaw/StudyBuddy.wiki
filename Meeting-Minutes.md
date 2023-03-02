@@ -324,4 +324,4 @@ Agenda: plan sprint 3, create and assign issues, go over sprint 3 grading
 ### Meeting Summary
 - assigned sprint 3 tasks
 - discussed implementation of remaining features and testing
-- Next Meeting (subject to change): **Thursday, March 2 at 7**
+- Next Meeting: **Saturday, March 4 at 1pm**
