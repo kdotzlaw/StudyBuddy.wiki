@@ -325,3 +325,33 @@ Agenda: plan sprint 3, create and assign issues, go over sprint 3 grading
 - assigned sprint 3 tasks
 - discussed implementation of remaining features and testing
 - Next Meeting: **Saturday, March 4 at 1pm**
+
+# 04/03/2023
+Time: 1pm - 1:45pm   
+Attendance: Everyone   
+Agenda: Progress updates, sprint 3 tasks   
+### Notes
+#### Progress Updates
+- Grade calculator UI almost complete; needs testing on larger display
+- Backend (db, server): still needs to complete edit task methods, test suite, calendar features, grade calcuation features/refactoring, bug fixes
+- Frontend branch updated with current frontend changes but not merged to dev branch yet
+- Frontend progress into switching stub data to fetch wrappers (requires non-opaque response from server)
+- CI/CD complete but not pushed yet -> locked out of docker account
+#### Notes
+- Bug #99 identified and tagged: responses from backend cannot be retrieved in frontend because server returns an opaque response (causing 401 errors)->possible solution with flask-course
+- Db changes needed to support grade breakdown (ref. frontend forms)
+- Features to work on: pages for class edit and task edit, logic for grade calculation (work with backend), db refactor, server responses, calendar (frontend done, needs backend progress)
+- Need test suites to include integration and acceptance testing  
+ 
+| Team Member| Task|
+|-|-|
+| Andrea| stub data to fetch wrappers, cypress testing (acceptance, integration), TODO for frontend forms|
+| Millan| Grade Breakdown Page UI, Create Class Page UI, enhance presentation|
+| Eli| backend docker containers, workflow for cypress testing, frontend forms/pages according to frontend TODO|
+| Ryan| flask demo, fix server response bugs, server tests, server GET/POST for edit tasks, calendar, grade calc|
+| Katrina| finish presentation, update meeting notes, git management, db refactor for grade breakdowns, edit tasks, calendar get/update, grade calculation|
+
+### Meeting Summary
+- Progress updates and tasks assigned for sprint 3
+- TA Meeting: **Friday, March 10th at TBD**
+- Next Meetings: **Tuesday, March 7th at 8pm** and **Thursday, March 9th at 8pm**
