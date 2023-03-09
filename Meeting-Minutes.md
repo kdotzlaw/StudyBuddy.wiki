@@ -355,3 +355,24 @@ Agenda: Progress updates, sprint 3 tasks
 - Progress updates and tasks assigned for sprint 3
 - TA Meeting: **Friday, March 10th at TBD**
 - Next Meetings: **Tuesday, March 7th at 8pm** and **Thursday, March 9th at 8pm**
+
+# 07/03/2023
+Time: 8:10pm - 8:30pm   
+Attendance: Everyone    
+Agenda: Progress updates, assign tasks
+
+### Notes
+- Frontend needs to finish API calls
+- Frontend has npm tests to run specific types of tests (ie integration)
+- Frontend will be merged with dev during this meeting
+- Backend tests fail on push but pass locally (tagged issue #101)
+- Backend needs server tests, db functions/tests for grade calculation
+- Millan working on UI for create class and grade calculator and related API calls
+- Andrea working on writing frontend tests, setting up integration tests and npm test suites, acceptance tests for timer features
+- Eli will help with frontend: refine buddy conversation (conversations reflect current state ie buddy reminds user about upcoming deadlines), implement dashboard accordion of top 5 impending deadlines (impending = at least 3 days before)
+- Ryan: fix flask server errors, bug fixes, API tests, update API documentation
+- Katrina: methods and tests for deadlines, grade calculation, Git management and project documentation
+### Summary
+- Merged frontend to develop
+- Identified and tagged issues: #101
+- Next Meeting: **Sunday March 12 @ 9:30pm**
