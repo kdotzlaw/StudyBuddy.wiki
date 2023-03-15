@@ -376,3 +376,41 @@ Agenda: Progress updates, assign tasks
 - Merged frontend to develop
 - Identified and tagged issues: #101
 - Next Meeting: **Sunday March 12 @ 9:30pm**
+
+# 12/03/2023
+Time: 9:30pm - 10:40pm   
+Attendance: Everyone   
+Agenda: Progress updates, go over sprint 3 requirements   
+### Notes
+- Millan: createClass and GradeCalculator UI is done, could be tinkered with still, fetch calls almost done, still TODO: unit tests
+- Docker workflows are updated, Docker containers should be done(manual pushes and auto pushes) → Link to containers on documents channel
+CI/CD pipeline done
+- Working on workflows for Integration/Acceptance Tests
+- All backend tests would be considered integration
+- Unit tests mainly fall under frontend tests (current component tests)
+- Frontend integration tests = component tests + server access
+- Acceptance tests for application → workflow will mock end-to-end
+- Server needs endpoint for letter grade
+- Andrea, Millan and Eli meeting Monday 7pm to setup Eli dev environment
+- Run VUE Dev: `npm run dev`
+- Run Flask Server: `python3 -m flask --app server.py run`
+- Millan Ryan work together to get api<->grade calc frontend working
+- Requirements: add to class page, ditch tag
+- Workflows will remain separate
+- Closed a bunch of issues 
+### TODO
+- All Tests done by **Wednesday**
+- Book TA Meeting → After 1:30pm
+- Frontend pushed to Develop by **Monday**
+- Frontend Enhancement pushed to Develop– **Wednesday**
+- Bug check using dev environment
+- Backend add letter goal →update class table with goal
+- **Andrea**: Add frontend tests to test plan
+- **Katrina/Ryan**: Add backend tests to test plan, close issues, system bug checks
+- Cleanup and document code – everyone by **Thursday**
+- **Eli**: workflows, deadline view, accordion, buddy dialog
+- **Millan**: Polish UI, finish fetch calls
+### Summary
+- Assigned remaining sprint3 tasks, gave progress updates, planned test suites/workflows, closed issues
+- Next Meeting to complete test plan: **Wednesday 10pm**
+- Meeting to Merge Dev to Main, sprint 3 final checks: **Thursday 8pm**
