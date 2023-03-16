@@ -414,3 +414,19 @@ CI/CD pipeline done
 - Assigned remaining sprint3 tasks, gave progress updates, planned test suites/workflows, closed issues
 - Next Meeting to complete test plan: **Wednesday 10pm**
 - Meeting to Merge Dev to Main, sprint 3 final checks: **Thursday 8pm**
+
+# 15/03/2023
+Time: 10pm - 11:30pm   
+Attendance: Everyone   
+Agenda: Test Plan, TODO for sprint 3
+
+### Notes
+- fixing backend test bugs
+- Test Plan: add tests, reorganize tests by type, update project scope
+- API tests need to be added to test plan (integration)
+- All backend tests need to pass
+- workflow for backend testing stays the same because backend unit/integration tests use the same method of testing (ie same dependencies)
+- Requirement card on requirement page needs delete button to discard requirement
+### Summary
+- Worked on test plan, discussed test organization
+- Next meeting: **Thursday, March 16th at 8pm**
