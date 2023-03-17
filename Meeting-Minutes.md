@@ -430,3 +430,17 @@ Agenda: Test Plan, TODO for sprint 3
 ### Summary
 - Worked on test plan, discussed test organization
 - Next meeting: **Thursday, March 16th at 8pm**
+
+# 16/03/2023
+Time: 9:17pm - 9:45pm   
+Attendance: Everyone   
+Agenda: Merge dev->main, push test plan, last minute todos, close issues & tag bugs for sprint 4
+### Notes
+- Merged dev to main
+- updated changelog for release 2.0.0
+- Show TA: overview of tests/workflows, testing plan, discuss features & give project overview
+- Closed issues: #17 #18 #19 #20 #21 #22 #23 #25 #26 #28 #29 #30 #52 #60 #63 #64 #99 #105
+### Summary
+- Dev merged to Main and all workflows pass
+- REMINDER: **TA Evaluation: Friday, March 17th at 1:30pm (central)**
+- Next Meeting: TBA
