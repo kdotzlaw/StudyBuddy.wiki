@@ -443,4 +443,18 @@ Agenda: Merge dev->main, push test plan, last minute todos, close issues & tag b
 ### Summary
 - Dev merged to Main and all workflows pass
 - REMINDER: **TA Evaluation: Friday, March 17th at 1:30pm (central)**
-- Next Meeting: TBA
+- Next Meeting: **Tuesday, March 21 at 9pm**
+
+# 17/03/2023
+Time: 1:30pm-2pm   
+Attendance: Katrina, Ryan, Andrea, Millan   
+Agenda: give project overview, present phase 3 for evaluation
+### Notes
+- introduced project to new TA
+- went over features 3 and 4
+- showed test plan
+- demonstrated tests run on pull to main
+- identified bug on adding requirement (appears to be local environment based) --> ** tagged #107 **
+- identified consistency issue: frontend timer unit test fails when CI tests run on both push and pull --> because acceptance tests dont complete before pull tests are run, causes issues
+### Summary
+- completed sprint 3 evaluation
