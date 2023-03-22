@@ -458,3 +458,25 @@ Agenda: give project overview, present phase 3 for evaluation
 - identified consistency issue: frontend timer unit test fails when CI tests run on both push and pull --> because acceptance tests dont complete before pull tests are run, causes issues
 ### Summary
 - completed sprint 3 evaluation
+
+# 21/03/2023
+Time: 9pm - 9:45pm   
+Attendance: Everyone   
+Agenda: set sprint 4 timeline, assign tasks
+### Notes
+- presentation **April 11**
+- could solve issue #107 by having all login checks pass (temporarily) but this could cause issues on invalid login or in test suites
+- Coding session on **Monday March 27th** to ensure frontend/backend consistency
+- Bugs, db changes done by **Friday March 24th**
+- Merge to main and test CI/CD **Thursday March 30th**
+- Clean code = full frontend/backend integration, no unnecessary comments, no prints, no console.log
+- Retrospective Q&As go in `feedbacks-retro` channel: questions are found under assignments->final project presentation
+- Demo could be done as gif
+- tagged issues #113, #112, #111, #110
+- **Katrina, Andrea**: clean code standard document, grade breakdown adjustment, bug fixes, frontend/backend integration
+- **Ryan**: load testing (1000 requests for 100 users concurrently), bug fixes
+- **Eli**: security scanner for CI/CD
+- **Millan**: presentation, frontend (as needed)
+### Summary
+- Assigned tasks for sprint 4, identified and tagged bugs, discussed sprint 4 timeline & requirements
+- Meetings: **Monday, March 27th** for group code, **Thursday, March 30th** for final merge/fixes, **Friday, March 31st** for TA evaluation
