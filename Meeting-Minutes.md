@@ -480,3 +480,21 @@ Agenda: set sprint 4 timeline, assign tasks
 ### Summary
 - Assigned tasks for sprint 4, identified and tagged bugs, discussed sprint 4 timeline & requirements
 - Meetings: **Monday, March 27th** for group code, **Thursday, March 30th** for final merge/fixes, **Friday, March 31st** for TA evaluation
+
+# 27/03/2023
+Time: 6pm - 8:15pm   
+Attendance: everyone   
+Agenda: solve environment issues, full system tests, prep for sprint 4   
+### Group Code
+- Working on cookie passing from frontend to backend and vice versa
+- Cookies not being passed seems to cause most of our bugs
+- Cookie problem was figured out: know how to solve it, Ryan and Andrea will work on implementation
+- Frontend data sent needs to include `withCredentials: true`
+withCredentials and username are new mandatory data fields
+- Flask-cors issues: studybuddy uses specific cache in certain location
+- Password hashing, and db updates for hashes
+- Linked sonar cloud to StudyBuddy repo
+- Closed #96, #115
+### Summary
+- resolved environment issues, system testing
+- Next meeting **Thursday, March 30th** for final merge/fixes
