@@ -1,6 +1,3 @@
-# Test Plan
-Link: https://github.com/kdotzlaw/StudyBuddy/blob/main/docs/SE2%20Test%20Plan.pdf
-
 # Sequence Diagrams
 ### Feature 1: Account Management
 ![Feature 1](https://github.com/kdotzlaw/StudyBuddy/blob/main/docs/Sequence_diagrams_Feature1.png)
